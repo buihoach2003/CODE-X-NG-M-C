@@ -1,3 +1,4 @@
+
 #banner h3 span {
     font-family: Gotham-Ultra;
     text-transform: uppercase;
@@ -877,6 +878,7 @@ h2:hover {
 
     /* footer */
     .col-lg-5 {
+        
         width: 45%;
     }
 

@@ -145,7 +145,7 @@
                 <div id="CSS" class="tab_content">
                     - Bàn cà phê cứng đơn giản với kệ mở
                     <br>
-                    - Phong cách hình học tối giản
+                    - Phong cách hình học tối giảnádfghjkl.ẽlo98765rdcmlo98765rfvklo95redcvko965rfbki98765rfvbko9876tgbnkoiuy
                     <br>
                     - Kệ bên trong có kích thước hoàn hảo cho
                     tạp chí, đế lót ly và các phụ kiện phòng khách khác
@@ -308,7 +308,7 @@
         </div>
 
     </section>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+   
     <script>
         $(".img-2").click(function (event) {
             var src = $(this).children().attr("src");
@@ -318,19 +318,28 @@
         })
     </script>
     <script>
-        $(document).ready(function () {
-            $('.tab_content').hide();
-            $('.tab_conten:first-child').fadeIn();
-            $('.clearfix li ').click(function () {
-                $('.clearfix li ').removeClass('selected');
-                $(this).addClass('selected');
-                let id_tab_content = $(this).children('a').attr('href');
-                $('.tab_content').hide();
-                $(id_tab_content).fadeIn();
-                return false;
-            }
-            );
-        });
+       $(document).ready(function () {
+    $('.tab_content').hide(); // Ẩn tất cả nội dung ban đầu
+    $('.tab_content:first').fadeIn(); // Hiển thị nội dung của tab đầu tiên
+    $('.clearfix li:first').addClass('selected'); // Đánh dấu tab đầu tiên là được chọn
+
+    $('.clearfix li').click(function () {
+        // Nếu tab đã được chọn, không thực hiện gì
+        if ($(this).hasClass('selected')) {
+            return false;
+        }
+
+        $('.clearfix li').removeClass('selected'); // Bỏ class 'selected' ở các tab khác
+        $(this).addClass('selected'); // Thêm class 'selected' cho tab được chọn
+
+        let id_tab_content = $(this).children('a').attr('href'); // Lấy ID của nội dung tương ứng
+        $('.tab_content').hide(); // Ẩn tất cả nội dung
+        $(id_tab_content).fadeIn(); // Hiển thị nội dung tương ứng
+
+        return false; // Ngăn sự kiện mặc định của liên kết
+    });
+});
+
     </script>
     <!-- footer -->
     <footer>
